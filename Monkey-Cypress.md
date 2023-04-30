@@ -89,5 +89,5 @@ Se encontraron los siguientes defectos:
 [Enlace de la incidencia](https://github.com/code-automators/ghost-issues/issues/15) 
 
 ### **Evidencias:**
-[Enlace de las evidencias](https://drive.google.com/drive/folders/1KpPu3eTNth_PCpN0ws8mbspy6ebjvwno)
+[Enlace de las evidencias](https://uniandes-my.sharepoint.com/:f:/g/personal/lj_torresm1_uniandes_edu_co/EsSZ9q-PmP1NnzrS_cpgP3UBWJeFAVWZ30XjGcEmfISAiA?e=sKlovq)
 
