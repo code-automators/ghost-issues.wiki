@@ -1,4 +1,5 @@
-Welcome to the ghost-issues wiki!
+# Iteración 2 de las Estrategia de Pruebas
+- Video de la estrategia (Iteración 2): https://www.youtube.com/watch?v=obL3KIOVUV8  
 
 ## **Objetivo:**
 
