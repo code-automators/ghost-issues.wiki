@@ -1,5 +1,3 @@
-# **RIPuppet**
-
 ### **Contexto de la prueba:**
 
 * Dispositivo: PC ThinkPad P15v 
