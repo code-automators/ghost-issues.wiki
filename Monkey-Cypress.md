@@ -88,3 +88,6 @@ Se encontraron los siguientes defectos:
 
 [Enlace de la incidencia](https://github.com/code-automators/ghost-issues/issues/15) 
 
+### **Evidencias:**
+[Enlace de las evidencias](https://drive.google.com/drive/folders/1KpPu3eTNth_PCpN0ws8mbspy6ebjvwno)
+
