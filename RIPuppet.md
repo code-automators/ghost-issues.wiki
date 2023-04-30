@@ -49,3 +49,5 @@ La prueba no. 2 de Chrome, en particular, reportó como error un scope de tipo �
 ### **Defectos encontrados:**
 No hay registro de incidencias o errores durante la ejecución de las pruebas con la herramienta RIPuppet en el sitio administrador de Ghost. La herramienta demostró facilidad en la instalación, ejecución en varios navegadores y automatización de pruebas repetitivas, aunque consume memoria y recursos del sistema. También se destacó la facilidad en la extracción de información y el descubrimiento de nuevas vistas.
 
+### **Evidencias:**
+[Enlace de las evidencias](https://drive.google.com/drive/folders/1KpPu3eTNth_PCpN0ws8mbspy6ebjvwno)
